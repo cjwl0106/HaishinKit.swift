@@ -14,7 +14,7 @@ Pod::Spec.new do |s|
   s.license      = "New BSD"
   s.author       = { "cjwl0106" => "cjwl0106@users.noreply.github.com" }
   s.authors      = { "cjwl0106" => "cjwl0106@users.noreply.github.com" }
-  s.source       = { :git => "https://github.com/cjwl0106/HaishinKit.swift.git", :branch => "hikcam" }
+  s.source       = { :git => "https://github.com/cjwl0106/HaishinKit.swift.git", :branch => "weloy" }
 
   s.ios.deployment_target = "15.0"
   s.osx.deployment_target = "12.0"
@@ -32,7 +32,6 @@ Pod::Spec.new do |s|
 
   s.subspec 'RTMPHaishinKit' do |rtmp|
     rtmp.source_files = "RTMPHaishinKit/Sources/**/*.swift"
-    rtmp.dependency 'HaishinKit/Logboard'
     rtmp.dependency 'HaishinKit/HaishinKit'
   end
 
