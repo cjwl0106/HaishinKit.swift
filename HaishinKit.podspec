@@ -27,7 +27,7 @@ Pod::Spec.new do |s|
 
   s.subspec 'HaishinKit' do |core|
     core.source_files = "HaishinKit/Sources/**/*.swift"
-    core.dependency 'Logboard', '~> 2.6.0'
+    core.dependency 'Logboard', '~> 2.5.0'
   end
 
   s.subspec 'RTMPHaishinKit' do |rtmp|
